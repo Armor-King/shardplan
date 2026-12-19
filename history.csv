@@ -1,0 +1,10 @@
+job,seconds
+checkout,90
+search,30
+profile,20
+refunds,80
+catalog,30
+login,20
+billing,70
+settings,10
+cart,10

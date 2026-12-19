@@ -6,6 +6,10 @@ Schedule pytest groups across workers, reclaim abandoned leases and aggregate JU
 
 [External benchmark](docs/experiment.md) · [Lease architecture](docs/architecture.md) · [Kubernetes trace](results/cluster.json) · [Integrated deployment](https://github.com/Armor-King/capacity-lab)
 
+![A lost worker lease and its reassignment](results/recovery/timeline.svg)
+
+The red bar measures time from the first claim to reassignment, including time spent waiting for an available worker. [Rebuild the timeline](timeline.py) from recorded events.
+
 ## Reproduce a worker loss
 
 ```sh

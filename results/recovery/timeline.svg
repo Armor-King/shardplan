@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 288" role="img"><title>Lease recovery timeline from coordinator events</title><rect width="940" height="288" rx="12" fill="#0f172a"/>
+<text x="22" y="33" fill="#cbd5e1" font-family="monospace" font-size="18">SHARDPLAN   /   32 groups completed</text>
+<text x="138.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">0s</text>
+<path d="M138.0 68v153" stroke="#334155"/>
+<text x="285.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">1s</text>
+<path d="M285.0 68v153" stroke="#334155"/>
+<text x="432.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">2s</text>
+<path d="M432.0 68v153" stroke="#334155"/>
+<text x="579.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">3s</text>
+<path d="M579.0 68v153" stroke="#334155"/>
+<text x="726.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">4s</text>
+<path d="M726.0 68v153" stroke="#334155"/>
+<text x="873.0" y="62" fill="#cbd5e1" font-family="monospace" font-size="14">5s</text>
+<path d="M873.0 68v153" stroke="#334155"/>
+<text x="22" y="102" fill="#cbd5e1" font-family="monospace" font-size="14">worker-0</text>
+<text x="22" y="154" fill="#cbd5e1" font-family="monospace" font-size="14">worker-1</text>
+<text x="22" y="206" fill="#cbd5e1" font-family="monospace" font-size="14">worker-2</text>
+<rect x="154.1269462108612" y="189" width="41.79093265533447" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[11]</title></rect>
+<rect x="153.87803864479065" y="137" width="42.22874641418457" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[10]</title></rect>
+<rect x="197.45340514183044" y="137" width="40.638920307159424" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[13]</title></rect>
+<rect x="197.2755389213562" y="189" width="41.081570625305176" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[12]</title></rect>
+<rect x="239.4613058567047" y="137" width="39.81218409538269" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[14]</title></rect>
+<rect x="239.6171271800995" y="189" width="40.35727834701538" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[15]</title></rect>
+<rect x="281.2548909187317" y="189" width="42.37896013259888" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[17]</title></rect>
+<rect x="280.5886723995209" y="137" width="48.65457105636597" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[16]</title></rect>
+<rect x="324.9512414932251" y="189" width="40.68283486366272" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[18]</title></rect>
+<rect x="330.5388343334198" y="137" width="42.10537910461426" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[19]</title></rect>
+<rect x="366.97291588783264" y="189" width="40.54572892189026" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[1]</title></rect>
+<rect x="373.99717712402344" y="137" width="41.35760498046875" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[20]</title></rect>
+<rect x="408.8476359844208" y="189" width="41.333807706832886" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[21]</title></rect>
+<rect x="416.647323846817" y="137" width="40.88558483123779" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[22]</title></rect>
+<rect x="451.51131105422974" y="189" width="40.50559949874878" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[23]</title></rect>
+<rect x="458.826922416687" y="137" width="48.72067070007324" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[24]</title></rect>
+<rect x="493.4479250907898" y="189" width="41.535786628723145" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[25]</title></rect>
+<rect x="508.87010049819946" y="137" width="42.34180974960327" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[26]</title></rect>
+<rect x="536.2669658660889" y="189" width="42.43598246574402" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[27]</title></rect>
+<rect x="138.0" y="85" width="441.0056188106537" height="24" rx="3" fill="#fb7185"><title>workload.py::test_roundtrip[0]</title></rect>
+<rect x="552.5434949398041" y="137" width="40.84005808830261" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[28]</title></rect>
+<rect x="580.0056188106537" y="189" width="48.0909366607666" height="24" rx="3" fill="#fbbf24"><title>workload.py::test_roundtrip[0]</title></rect>
+<rect x="594.780886888504" y="137" width="40.764320373535156" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[29]</title></rect>
+<rect x="629.435079574585" y="189" width="40.52035450935364" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[2]</title></rect>
+<rect x="636.8314054012299" y="137" width="40.44342517852783" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[30]</title></rect>
+<rect x="671.2985143661499" y="189" width="41.6195502281189" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[31]</title></rect>
+<rect x="678.5789730548859" y="137" width="41.713337421417236" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[3]</title></rect>
+<rect x="714.2486679553986" y="189" width="40.63131499290466" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[4]</title></rect>
+<rect x="721.5861840248108" y="137" width="41.480762004852295" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[5]</title></rect>
+<rect x="756.3587322235107" y="189" width="41.58415222167969" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[6]</title></rect>
+<rect x="764.374032497406" y="137" width="41.28530192375183" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[7]</title></rect>
+<rect x="806.9833137989044" y="137" width="40.65493702888489" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[9]</title></rect>
+<rect x="799.2733125686646" y="189" width="49.41895771026611" height="24" rx="3" fill="#2dd4bf"><title>workload.py::test_roundtrip[8]</title></rect>
+<text x="22" y="258" fill="#fb7185" font-family="monospace" font-size="14">Abandoned lease until reassigned</text>
+<text x="350" y="258" fill="#2dd4bf" font-family="monospace" font-size="14">Completed</text>
+<text x="520" y="258" fill="#fbbf24" font-family="monospace" font-size="14">Recovered group</text>
+</svg>

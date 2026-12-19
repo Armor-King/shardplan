@@ -1,4 +1,5 @@
 """Plan independent CI jobs from historical runtime estimates."""
+
 import argparse
 import csv
 import heapq
@@ -27,12 +28,22 @@ def plan(jobs, workers):
         shards[index].append(name)
         heapq.heapreplace(queue, (elapsed + seconds, index))
 
-    bound = max(max(s for _, s in jobs),
-                (sum(baseline) + count - 1) // count)
-    return dict(round_robin_seconds=max(baseline),
-                planned_seconds=max(queue)[0], lower_bound_seconds=bound,
-                shards=[dict(worker=i, seconds=s, jobs=shards[i])
-                        for s, i in sorted(queue, key=lambda pair: pair[1])])
+    strategy = "longest-first"
+    if max(baseline) < max(queue)[0]:
+        strategy = "round-robin"
+        shards = [sorted(name for name, _ in jobs[i::count]) for i in range(count)]
+        queue = [(elapsed, i) for i, elapsed in enumerate(baseline)]
+    bound = max(max(s for _, s in jobs), (sum(baseline) + count - 1) // count)
+    return dict(
+        strategy=strategy,
+        round_robin_seconds=max(baseline),
+        planned_seconds=max(queue)[0],
+        lower_bound_seconds=bound,
+        shards=[
+            dict(worker=i, seconds=s, jobs=shards[i])
+            for s, i in sorted(queue, key=lambda pair: pair[1])
+        ],
+    )
 
 
 def main():

@@ -1,7 +1,9 @@
 """Repeatable CPU workload with intentionally clustered heavy tests."""
+
 import os
 import random
 import zlib
+
 import pytest
 
 

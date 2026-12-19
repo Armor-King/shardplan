@@ -1,0 +1,687 @@
+{
+  "jobs": [
+    {
+      "name": "workload.py::test_roundtrip[0]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 2,
+      "elapsed": 331
+    },
+    {
+      "name": "workload.py::test_roundtrip[10]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 289
+    },
+    {
+      "name": "workload.py::test_roundtrip[11]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 287
+    },
+    {
+      "name": "workload.py::test_roundtrip[12]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 283
+    },
+    {
+      "name": "workload.py::test_roundtrip[13]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 280
+    },
+    {
+      "name": "workload.py::test_roundtrip[14]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 275
+    },
+    {
+      "name": "workload.py::test_roundtrip[15]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 279
+    },
+    {
+      "name": "workload.py::test_roundtrip[16]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 335
+    },
+    {
+      "name": "workload.py::test_roundtrip[17]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 293
+    },
+    {
+      "name": "workload.py::test_roundtrip[18]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 281
+    },
+    {
+      "name": "workload.py::test_roundtrip[19]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 291
+    },
+    {
+      "name": "workload.py::test_roundtrip[1]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 280
+    },
+    {
+      "name": "workload.py::test_roundtrip[20]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 286
+    },
+    {
+      "name": "workload.py::test_roundtrip[21]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 286
+    },
+    {
+      "name": "workload.py::test_roundtrip[22]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 283
+    },
+    {
+      "name": "workload.py::test_roundtrip[23]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 279
+    },
+    {
+      "name": "workload.py::test_roundtrip[24]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 336
+    },
+    {
+      "name": "workload.py::test_roundtrip[25]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 287
+    },
+    {
+      "name": "workload.py::test_roundtrip[26]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 292
+    },
+    {
+      "name": "workload.py::test_roundtrip[27]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 293
+    },
+    {
+      "name": "workload.py::test_roundtrip[28]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 282
+    },
+    {
+      "name": "workload.py::test_roundtrip[29]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 282
+    },
+    {
+      "name": "workload.py::test_roundtrip[2]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 280
+    },
+    {
+      "name": "workload.py::test_roundtrip[30]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 280
+    },
+    {
+      "name": "workload.py::test_roundtrip[31]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 287
+    },
+    {
+      "name": "workload.py::test_roundtrip[3]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 288
+    },
+    {
+      "name": "workload.py::test_roundtrip[4]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 280
+    },
+    {
+      "name": "workload.py::test_roundtrip[5]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 287
+    },
+    {
+      "name": "workload.py::test_roundtrip[6]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 287
+    },
+    {
+      "name": "workload.py::test_roundtrip[7]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 285
+    },
+    {
+      "name": "workload.py::test_roundtrip[8]",
+      "status": "passed",
+      "worker": "worker-2",
+      "tries": 1,
+      "elapsed": 341
+    },
+    {
+      "name": "workload.py::test_roundtrip[9]",
+      "status": "passed",
+      "worker": "worker-1",
+      "tries": 1,
+      "elapsed": 281
+    }
+  ],
+  "events": [
+    {
+      "run": "demo",
+      "at": 1797712194.802361,
+      "name": "workload.py::test_roundtrip[0]",
+      "kind": "claim",
+      "worker": "worker-0"
+    },
+    {
+      "run": "demo",
+      "at": 1797712194.9103749,
+      "name": "workload.py::test_roundtrip[10]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712194.9120681,
+      "name": "workload.py::test_roundtrip[11]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.203163,
+      "name": "workload.py::test_roundtrip[11]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.204448,
+      "name": "workload.py::test_roundtrip[10]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.205596,
+      "name": "workload.py::test_roundtrip[12]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.206806,
+      "name": "workload.py::test_roundtrip[13]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.490064,
+      "name": "workload.py::test_roundtrip[13]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.4918652,
+      "name": "workload.py::test_roundtrip[12]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.492574,
+      "name": "workload.py::test_roundtrip[14]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.493634,
+      "name": "workload.py::test_roundtrip[15]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.770208,
+      "name": "workload.py::test_roundtrip[14]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.772352,
+      "name": "workload.py::test_roundtrip[16]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.774976,
+      "name": "workload.py::test_roundtrip[15]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712195.776884,
+      "name": "workload.py::test_roundtrip[17]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.071979,
+      "name": "workload.py::test_roundtrip[17]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.0741382,
+      "name": "workload.py::test_roundtrip[18]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.1101382,
+      "name": "workload.py::test_roundtrip[16]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.112149,
+      "name": "workload.py::test_roundtrip[19]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.3576949,
+      "name": "workload.py::test_roundtrip[18]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.36,
+      "name": "workload.py::test_roundtrip[1]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.4053829,
+      "name": "workload.py::test_roundtrip[19]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.407784,
+      "name": "workload.py::test_roundtrip[20]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.642624,
+      "name": "workload.py::test_roundtrip[1]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.644862,
+      "name": "workload.py::test_roundtrip[21]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.695931,
+      "name": "workload.py::test_roundtrip[20]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.697921,
+      "name": "workload.py::test_roundtrip[22]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.932847,
+      "name": "workload.py::test_roundtrip[21]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.935091,
+      "name": "workload.py::test_roundtrip[23]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.982857,
+      "name": "workload.py::test_roundtrip[22]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712196.984857,
+      "name": "workload.py::test_roundtrip[24]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.217442,
+      "name": "workload.py::test_roundtrip[23]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.220374,
+      "name": "workload.py::test_roundtrip[25]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.323093,
+      "name": "workload.py::test_roundtrip[24]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.3252869,
+      "name": "workload.py::test_roundtrip[26]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.5097332,
+      "name": "workload.py::test_roundtrip[25]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.51166,
+      "name": "workload.py::test_roundtrip[27]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.620129,
+      "name": "workload.py::test_roundtrip[26]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.6223848,
+      "name": "workload.py::test_roundtrip[28]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.807143,
+      "name": "workload.py::test_roundtrip[27]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.809202,
+      "name": "workload.py::test_roundtrip[0]",
+      "kind": "reclaim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.907011,
+      "name": "workload.py::test_roundtrip[28]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712197.909714,
+      "name": "workload.py::test_roundtrip[29]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.143154,
+      "name": "workload.py::test_roundtrip[0]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.1454568,
+      "name": "workload.py::test_roundtrip[2]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.193825,
+      "name": "workload.py::test_roundtrip[29]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.195772,
+      "name": "workload.py::test_roundtrip[30]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.4279082,
+      "name": "workload.py::test_roundtrip[2]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.430242,
+      "name": "workload.py::test_roundtrip[31]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.4777,
+      "name": "workload.py::test_roundtrip[30]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.479769,
+      "name": "workload.py::test_roundtrip[3]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.720171,
+      "name": "workload.py::test_roundtrip[31]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.72242,
+      "name": "workload.py::test_roundtrip[4]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.770336,
+      "name": "workload.py::test_roundtrip[3]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712198.772335,
+      "name": "workload.py::test_roundtrip[5]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.0056262,
+      "name": "workload.py::test_roundtrip[4]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.008883,
+      "name": "workload.py::test_roundtrip[6]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.0613198,
+      "name": "workload.py::test_roundtrip[5]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.0634089,
+      "name": "workload.py::test_roundtrip[7]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.298571,
+      "name": "workload.py::test_roundtrip[6]",
+      "kind": "passed",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.300819,
+      "name": "workload.py::test_roundtrip[8]",
+      "kind": "claim",
+      "worker": "worker-2"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.351064,
+      "name": "workload.py::test_roundtrip[7]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.353268,
+      "name": "workload.py::test_roundtrip[9]",
+      "kind": "claim",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.6366348,
+      "name": "workload.py::test_roundtrip[9]",
+      "kind": "passed",
+      "worker": "worker-1"
+    },
+    {
+      "run": "demo",
+      "at": 1797712199.643805,
+      "name": "workload.py::test_roundtrip[8]",
+      "kind": "passed",
+      "worker": "worker-2"
+    }
+  ],
+  "passed": true,
+  "elapsed_s": 5.197
+}

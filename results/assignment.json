@@ -1,0 +1,76 @@
+{
+  "costs_ms": [
+    [
+      "tests/test_version.py",
+      6059
+    ],
+    [
+      "tests/test_specifiers.py",
+      651
+    ],
+    [
+      "tests/test_markers.py",
+      958
+    ],
+    [
+      "tests/test_requirements.py",
+      2663
+    ],
+    [
+      "tests/test_utils.py",
+      353
+    ],
+    [
+      "tests/test_licenses.py",
+      343
+    ]
+  ],
+  "groups": {
+    "serial": [
+      [
+        "tests/test_version.py",
+        "tests/test_specifiers.py",
+        "tests/test_markers.py",
+        "tests/test_requirements.py",
+        "tests/test_utils.py",
+        "tests/test_licenses.py"
+      ]
+    ],
+    "round_robin": [
+      [
+        "tests/test_version.py",
+        "tests/test_markers.py",
+        "tests/test_utils.py"
+      ],
+      [
+        "tests/test_specifiers.py",
+        "tests/test_requirements.py",
+        "tests/test_licenses.py"
+      ]
+    ],
+    "shardplan": [
+      [
+        "tests/test_version.py"
+      ],
+      [
+        "tests/test_requirements.py",
+        "tests/test_markers.py",
+        "tests/test_specifiers.py",
+        "tests/test_utils.py",
+        "tests/test_licenses.py"
+      ]
+    ],
+    "xdist": [
+      [
+        "-n",
+        "2",
+        "tests/test_version.py",
+        "tests/test_specifiers.py",
+        "tests/test_markers.py",
+        "tests/test_requirements.py",
+        "tests/test_utils.py",
+        "tests/test_licenses.py"
+      ]
+    ]
+  }
+}

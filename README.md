@@ -1,10 +1,30 @@
 # ShardPlan
 
+Schedule pytest groups across workers, reclaim abandoned leases and aggregate JUnit evidence. A separate static planner compares longest-first with the input-order baseline.
+
+**26,453 upstream cases per run · 6.85 s median with two static workers · 32 groups recovered after a worker loss**
+
+[External benchmark](docs/experiment.md) · [Lease architecture](docs/architecture.md) · [Kubernetes trace](results/cluster.json) · [Integrated deployment](https://github.com/Armor-King/capacity-lab)
+
+## Reproduce a worker loss
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install . -r dev.txt
+make check
+python -m fleet.demo workload.py recovery --workers 3 --crash
+```
+
+Open recovery/dashboard.html for assignment counts and recovery/run.json for the event timeline. The merged suite.xml feeds [Release Ledger](https://github.com/Armor-King/release-ledger). Group related cases with `@pytest.mark.affinity("database")`. The plugin writes a manifest when pytest receives `--shard-manifest=manifest.json`.
+
+For a Kubernetes demo on a dedicated Colima VM with Docker and K3s sharing the image store, run `DOCKER_CONTEXT=colima-portfolio LAB_CONTEXT=colima-portfolio bash cluster.sh`. It creates and cleans up a temporary namespace. The [Jenkins pipeline](Jenkinsfile) exercises process recovery. The coordinator requires a trusted environment and a private FLEET_TOKEN.
+
 **How many pytest workers should this suite use?** Four workers gave the fastest median here. Eight increased both latency and allocated worker time.
 
 ShardPlan uses JUnit timing history to divide independent tests among workers. The scheduler runs on the Python standard library. The included experiment compares it with round robin and pytest-xdist.
 
-## Measurements
+## Original compression microbenchmark
 
 Median wall time in milliseconds, five runs per cell with stable test sizes on an eight-logical-CPU Apple Silicon Mac.
 
@@ -58,7 +78,7 @@ Timing includes process launch, collection and teardown. Static plans use one py
 
 ## Design trade-offs
 
-Assignment takes O(n log n) for sorting and O(n log k) for placement across k active workers. A deterministic name tie-break makes plans reviewable. A lower bound is the larger of the longest job and the rounded-up mean load.
+Assignment takes O(n log n) for sorting and O(n log k) for placement across k active workers. The planner chooses round robin when its predicted finish is earlier. Ties favor longest-first. A lower bound is the larger of the longest job and the rounded-up mean load.
 
 For durations 3, 3, 2, 2, 2 two workers receive 7 and 5. Grouping the threes separately gives 6 and 6. The [tests](test_shardplan.py) exercise that counterexample and check bounds against exhaustive optima on 1,024 inputs.
 

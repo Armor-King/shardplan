@@ -1,0 +1,7 @@
+*
+!fleet/*.py
+!pyproject.toml
+!shardplan.py
+!history.py
+!workload.py
+!kube.py

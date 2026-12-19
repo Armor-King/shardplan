@@ -1,0 +1,679 @@
+{
+  "jobs": [
+    {
+      "name": "workload.py::test_roundtrip[0]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 678
+    },
+    {
+      "name": "workload.py::test_roundtrip[10]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 468
+    },
+    {
+      "name": "workload.py::test_roundtrip[11]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 577
+    },
+    {
+      "name": "workload.py::test_roundtrip[12]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 471
+    },
+    {
+      "name": "workload.py::test_roundtrip[13]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 617
+    },
+    {
+      "name": "workload.py::test_roundtrip[14]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 519
+    },
+    {
+      "name": "workload.py::test_roundtrip[15]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 575
+    },
+    {
+      "name": "workload.py::test_roundtrip[16]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 521
+    },
+    {
+      "name": "workload.py::test_roundtrip[17]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 522
+    },
+    {
+      "name": "workload.py::test_roundtrip[18]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 520
+    },
+    {
+      "name": "workload.py::test_roundtrip[19]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 528
+    },
+    {
+      "name": "workload.py::test_roundtrip[1]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 518
+    },
+    {
+      "name": "workload.py::test_roundtrip[20]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 520
+    },
+    {
+      "name": "workload.py::test_roundtrip[21]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 467
+    },
+    {
+      "name": "workload.py::test_roundtrip[22]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 471
+    },
+    {
+      "name": "workload.py::test_roundtrip[23]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 420
+    },
+    {
+      "name": "workload.py::test_roundtrip[24]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 486
+    },
+    {
+      "name": "workload.py::test_roundtrip[25]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 366
+    },
+    {
+      "name": "workload.py::test_roundtrip[26]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 365
+    },
+    {
+      "name": "workload.py::test_roundtrip[27]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 417
+    },
+    {
+      "name": "workload.py::test_roundtrip[28]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 417
+    },
+    {
+      "name": "workload.py::test_roundtrip[29]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 416
+    },
+    {
+      "name": "workload.py::test_roundtrip[2]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 418
+    },
+    {
+      "name": "workload.py::test_roundtrip[30]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 416
+    },
+    {
+      "name": "workload.py::test_roundtrip[31]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 417
+    },
+    {
+      "name": "workload.py::test_roundtrip[3]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 368
+    },
+    {
+      "name": "workload.py::test_roundtrip[4]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 366
+    },
+    {
+      "name": "workload.py::test_roundtrip[5]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 416
+    },
+    {
+      "name": "workload.py::test_roundtrip[6]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 419
+    },
+    {
+      "name": "workload.py::test_roundtrip[7]",
+      "status": "passed",
+      "worker": "runner-3",
+      "tries": 1,
+      "elapsed": 421
+    },
+    {
+      "name": "workload.py::test_roundtrip[8]",
+      "status": "passed",
+      "worker": "runner-1",
+      "tries": 1,
+      "elapsed": 420
+    },
+    {
+      "name": "workload.py::test_roundtrip[9]",
+      "status": "passed",
+      "worker": "runner-2",
+      "tries": 1,
+      "elapsed": 319
+    }
+  ],
+  "events": [
+    {
+      "run": "cluster",
+      "at": 1797712425.6388476,
+      "name": "workload.py::test_roundtrip[0]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712425.9064894,
+      "name": "workload.py::test_roundtrip[10]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.1155796,
+      "name": "workload.py::test_roundtrip[11]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.3233583,
+      "name": "workload.py::test_roundtrip[0]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.3293755,
+      "name": "workload.py::test_roundtrip[12]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.3797116,
+      "name": "workload.py::test_roundtrip[10]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.384929,
+      "name": "workload.py::test_roundtrip[13]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.7024264,
+      "name": "workload.py::test_roundtrip[11]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.7127318,
+      "name": "workload.py::test_roundtrip[14]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.8069134,
+      "name": "workload.py::test_roundtrip[12]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712426.865418,
+      "name": "workload.py::test_roundtrip[15]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.0129976,
+      "name": "workload.py::test_roundtrip[13]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.020783,
+      "name": "workload.py::test_roundtrip[16]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.2417948,
+      "name": "workload.py::test_roundtrip[14]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.24614,
+      "name": "workload.py::test_roundtrip[17]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.4506025,
+      "name": "workload.py::test_roundtrip[15]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.4558394,
+      "name": "workload.py::test_roundtrip[18]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.5498855,
+      "name": "workload.py::test_roundtrip[16]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.576186,
+      "name": "workload.py::test_roundtrip[19]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.774985,
+      "name": "workload.py::test_roundtrip[17]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.7809477,
+      "name": "workload.py::test_roundtrip[1]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.9823737,
+      "name": "workload.py::test_roundtrip[18]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712427.9922562,
+      "name": "workload.py::test_roundtrip[20]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.1148014,
+      "name": "workload.py::test_roundtrip[19]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.1195815,
+      "name": "workload.py::test_roundtrip[21]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.307764,
+      "name": "workload.py::test_roundtrip[1]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.3205194,
+      "name": "workload.py::test_roundtrip[22]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.5195992,
+      "name": "workload.py::test_roundtrip[20]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.5245898,
+      "name": "workload.py::test_roundtrip[23]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.5932,
+      "name": "workload.py::test_roundtrip[21]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.5998683,
+      "name": "workload.py::test_roundtrip[24]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.7996519,
+      "name": "workload.py::test_roundtrip[22]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.80446,
+      "name": "workload.py::test_roundtrip[25]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.9508126,
+      "name": "workload.py::test_roundtrip[23]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712428.9551013,
+      "name": "workload.py::test_roundtrip[26]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.0936146,
+      "name": "workload.py::test_roundtrip[24]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.098946,
+      "name": "workload.py::test_roundtrip[27]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.1740167,
+      "name": "workload.py::test_roundtrip[25]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.1769261,
+      "name": "workload.py::test_roundtrip[28]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.3250291,
+      "name": "workload.py::test_roundtrip[26]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.3299477,
+      "name": "workload.py::test_roundtrip[29]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.5208344,
+      "name": "workload.py::test_roundtrip[27]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.52559,
+      "name": "workload.py::test_roundtrip[2]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.5970578,
+      "name": "workload.py::test_roundtrip[28]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.6035197,
+      "name": "workload.py::test_roundtrip[30]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.7493591,
+      "name": "workload.py::test_roundtrip[29]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.7531617,
+      "name": "workload.py::test_roundtrip[31]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.9467838,
+      "name": "workload.py::test_roundtrip[2]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712429.9499736,
+      "name": "workload.py::test_roundtrip[3]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.0226183,
+      "name": "workload.py::test_roundtrip[30]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.0263226,
+      "name": "workload.py::test_roundtrip[4]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.1756897,
+      "name": "workload.py::test_roundtrip[31]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.1794207,
+      "name": "workload.py::test_roundtrip[5]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.321992,
+      "name": "workload.py::test_roundtrip[3]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.3267117,
+      "name": "workload.py::test_roundtrip[6]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.3966107,
+      "name": "workload.py::test_roundtrip[4]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.3999631,
+      "name": "workload.py::test_roundtrip[7]",
+      "kind": "claim",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.6000285,
+      "name": "workload.py::test_roundtrip[5]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.60667,
+      "name": "workload.py::test_roundtrip[8]",
+      "kind": "claim",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.7497382,
+      "name": "workload.py::test_roundtrip[6]",
+      "kind": "passed",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.7535481,
+      "name": "workload.py::test_roundtrip[9]",
+      "kind": "claim",
+      "worker": "runner-2"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712430.8255951,
+      "name": "workload.py::test_roundtrip[7]",
+      "kind": "passed",
+      "worker": "runner-3"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712431.030678,
+      "name": "workload.py::test_roundtrip[8]",
+      "kind": "passed",
+      "worker": "runner-1"
+    },
+    {
+      "run": "cluster",
+      "at": 1797712431.0769835,
+      "name": "workload.py::test_roundtrip[9]",
+      "kind": "passed",
+      "worker": "runner-2"
+    }
+  ],
+  "passed": true
+}

@@ -1,5 +1,7 @@
 # ShardPlan
 
+[![Tests](https://github.com/Armor-King/shardplan/actions/workflows/tests.yml/badge.svg)](https://github.com/Armor-King/shardplan/actions/workflows/tests.yml) · [MIT](LICENSE) · [Changes](CHANGELOG.md)
+
 Schedule pytest groups across workers, reclaim abandoned leases and aggregate JUnit evidence. A separate static planner compares longest-first with the input-order baseline.
 
 **26,453 upstream cases per run · 6.85 s median with two static workers · 32 groups recovered after a worker loss**

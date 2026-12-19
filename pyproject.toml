@@ -1,8 +1,11 @@
 [build-system]
-requires = ["setuptools>=70"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "MIT"
+authors = [{name = "Or Amoyal"}]
+readme = "README.md"
 name = "or-shardplan"
 version = "0.2.0"
 requires-python = ">=3.12"
@@ -18,3 +21,6 @@ shard-worker = "fleet.worker:main"
 
 [project.entry-points.pytest11]
 shardplan = "fleet.plugin"
+
+[project.urls]
+Repository = "https://github.com/Armor-King/shardplan"
